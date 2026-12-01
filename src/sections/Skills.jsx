@@ -14,19 +14,19 @@ export const Skills = () => {
           {[
             {
               title: "Frontend",
-              items: ["React", "Angular", "JavaScript", "HTML", "CSS", "Tailwind"],
+              items: ["React.js", "Angular", "JavaScript", "TypeScript", "HTML5", "CSS", "Tailwind CSS"],
             },
             {
               title: "Backend",
-              items: ["Java", "Spring Boot", "Hibernate", "Python"],
+              items: ["Node.js", "Java", "Spring Boot", "REST APIs", "Python"],
             },
             {
               title: "Databases",
-              items: ["MySQL", "PostgreSQL", "SQL"],
+              items: ["MySQL", "MongoDB", "SQL"],
             },
             {
               title: "Tools & Platforms",
-              items: ["Git", "SAP (OTC, GTS)", "Stripe", "REST APIs"],
+              items: ["Git & GitHub", "SAP OTC & GTS", "Stripe API", "CI/CD", "Socket.io", "Strapi", "Gemini, Claude & ChatGPT"],
             },
           ].map((group, idx) => (
             <div

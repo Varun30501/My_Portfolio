@@ -49,16 +49,14 @@ export const About = () => {
 
             <div className="space-y-4 text-muted-foreground animate-fade-in animation-delay-200">
               <p>
-                I'm a full-stack web developer with hands-on experience building scalable,
-                real-world applications using modern frontend and backend technologies. I
-                enjoy working across the entire stack — from crafting responsive user
-                interfaces to designing robust backend APIs and database schemas.
+                I'm a full-stack developer experienced in responsive applications with React,
+                TypeScript, JavaScript, Tailwind CSS, and REST APIs. I work across the stack,
+                from polished user interfaces to backend services and data storage.
               </p>
               <p>
-                Alongside independent development, I currently work as a Programmer Analyst
-                at Cognizant, supporting enterprise SAP Order-to-Cash and Global Trade
-                Services systems. This experience has strengthened my understanding of
-                production-critical systems, debugging, and cross-team collaboration.
+                My experience includes building production-oriented UI modules at Nura9
+                Technologies and supporting enterprise SAP Order-to-Cash workflows at
+                Cognizant, with additional exposure to SAP Global Trade Services.
               </p>
               <p>
                 I take pride in writing clean, maintainable code and continuously improving

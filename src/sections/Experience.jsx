@@ -1,11 +1,20 @@
 const experiences = [
   {
-    period: "Jun 2024 — Feb 2026",
-    role: "Programmer Analyst",
+    period: "Jun 2026 — Present",
+    role: "Frontend Developer",
+    company: "Nura9 Technologies",
+    description:
+      "Building React and TypeScript UI modules with Tailwind CSS and backend REST APIs for a social home feed and school ERP. Analyzed pages with 100+ student and class data API calls, coordinated redundant request fixes with backend teammates, and integrated team modules through GitHub pull requests.",
+    technologies: ["React", "TypeScript", "Tailwind CSS", "REST APIs", "GitHub"],
+    current: true,
+  },
+  {
+    period: "Jun 2024 — Present",
+    role: "Programmer Analyst - SAP OTC Consultant",
     company: "Cognizant",
     description:
-      "Providing production support for enterprise SAP Order-to-Cash and Global Trade Services systems. Handling incident resolution, root-cause analysis, regression testing, and collaborating with cross-functional teams to ensure reliable business operations.",
-    technologies: ["SAP OTC", "SAP GTS", "Incident Management", "Testing"],
+      "Supporting incident resolution and troubleshooting across SAP Order-to-Cash workflows, including order processing, billing, and shipping. Collaborating on end-user support, training, testing, system enhancements, process improvements, and partial SAP GTS freight and customs updates.",
+    technologies: ["SAP OTC", "SAP GTS", "Incident Support", "Testing"],
     current: true,
   },
   {
@@ -62,8 +71,7 @@ export const Experience = () => {
             className="text-muted-foreground
            animate-fade-in animation-delay-200"
           >
-            A timeline of my professional growth, from curious beginner to
-            senior engineer leading teams and building products at scale.
+            A timeline of my software development and enterprise systems experience.
           </p>
         </div>
 

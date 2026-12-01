@@ -12,12 +12,13 @@ import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
 import { trackEvent } from "../utils/analytics";
 import { useState } from "react";
 
-const RESUME_LAST_UPDATED = "September 2025";
+const RESUME_LAST_UPDATED = "2026";
 
 const skills = [
   { name: "React.js", roles: ["frontend", "fullstack"] },
   { name: "Angular", roles: ["frontend", "fullstack"] },
   { name: "JavaScript (ES6+)", roles: ["frontend", "fullstack"] },
+  { name: "TypeScript", roles: ["frontend", "fullstack"] },
   { name: "HTML5", roles: ["frontend"] },
   { name: "CSS3", roles: ["frontend"] },
   { name: "Tailwind CSS", roles: ["frontend"] },
@@ -25,11 +26,11 @@ const skills = [
 
   { name: "Java", roles: ["fullstack"] },
   { name: "Spring Boot", roles: ["fullstack"] },
-  { name: "Hibernate ORM", roles: ["fullstack"] },
   { name: "Python", roles: ["fullstack"] },
+  { name: "Node.js", roles: ["fullstack"] },
 
   { name: "MySQL", roles: ["fullstack"] },
-  { name: "PostgreSQL", roles: ["fullstack"] },
+  { name: "MongoDB", roles: ["fullstack"] },
   { name: "RESTful APIs", roles: ["fullstack"] },
 
   { name: "Stripe Payment Integration", roles: ["fullstack"] },
@@ -82,7 +83,7 @@ export const Hero = () => {
             <div className="animate-fade-in">
               <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-sm text-primary">
                 <span className="w-2 h-2 bg-primary rounded-full animate-pulse" />
-                Software Engineer • Full-Stack Developer
+                Full Stack Developer • React & TypeScript
               </span>
             </div>
 
@@ -98,9 +99,8 @@ export const Hero = () => {
                 </span>
               </h1>
               <p className="text-lg text-muted-foreground max-w-lg animate-fade-in animation-delay-200">
-                Hi, I'm Varun V — a Full-Stack Web Developer specializing in React, Angular,
-                and Spring Boot. I build scalable, production-ready web applications with
-                real-world features, clean architecture, and strong performance.
+                Hi, I'm Varun V — a Full Stack Developer building responsive, production-oriented
+                applications with React, TypeScript, Node.js, Spring Boot, and REST APIs.
               </p>
             </div>
 
@@ -117,14 +117,14 @@ export const Hero = () => {
                 </AnimatedBorderButton>
               </button>
               <a
-                href="/Varun_V_Fullstack_Resume.pdf"
+                href="/Varun_Full-Stack_Resume.pdf"
                 download
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() =>
                   trackEvent("download_cv", {
                     location: "hero",
-                    file: "Varun_V_Fullstack_Resume.pdf",
+                    file: "Varun_Full-Stack_Resume.pdf",
                   })
                 }
               >
@@ -186,7 +186,7 @@ export const Hero = () => {
                 </div>
                 {/* Stats Badge */}
                 <div className="absolute -top-4 -left-4 glass rounded-xl px-4 py-3 animate-float animation-delay-500">
-                  <div className="text-2xl font-bold text-primary">1.5+</div>
+                  <div className="text-2xl font-bold text-primary">3+</div>
                   <div className="text-xs text-muted-foreground">
                     Years Exp.
                   </div>
